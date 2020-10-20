@@ -1,6 +1,6 @@
 ## Adobe Integration
 
-illuminate's integration with Adobe is configured by using the following data:=
+illuminate's integration with Adobe is configured by using the following data:
 
 - API Key
 - Client Secret
@@ -8,7 +8,7 @@ illuminate's integration with Adobe is configured by using the following data:=
 - Target Profile
 - Global Company ID
 
-These are the instructions provided to users setting up the integration:=
+These are the instructions provided to users setting up the integration:
 
 illuminate integrates with Adobe accounts that have A4T!
 
