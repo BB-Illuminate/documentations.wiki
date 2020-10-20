@@ -1,6 +1,7 @@
 # illuminate
 
-welcome to the illuminate documentation, in here you can find some usefull information about the system.
+[[/imgs/logo.png|alt=illumate logo]]
 
-For the api documentation, please refer to [this link](https://api.illuminate.app/v1/api/docs)
+Welcome to the illuminate documentation, in here you can find some useful information about the system.
 
+For the API documentation, please refer to [this link](https://api.illuminate.app/v1/api/docs)
