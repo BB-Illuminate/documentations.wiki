@@ -16,7 +16,7 @@ Pull test data into illuminate from Adobe, quickly tying data to rich case study
 
 1. Login to Adobe IO Console - https://www.adobe.io/
 2. Create a new API Key for Adobe Analytics using the illuminate-provided public key. Make sure you set up using the "Service Account Integration" type.
-3. After creating, click "Services and add "Adobe Target" and select the appropriate product profile. It is often "Default Workspace."
+3. After creating, click "Services" and add "Adobe Target" and select the appropriate product profile. It is often "Default Workspace."
 4. Once this is completed, please enter the following information:
 API Key
 Client Secret
