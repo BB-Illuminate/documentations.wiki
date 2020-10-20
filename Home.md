@@ -1,6 +1,7 @@
-# illuminate
-
 [[/imgs/logo.png|alt=illumate logo]]
+
+<br />
+<br />
 
 Welcome to the illuminate documentation, in here you can find some useful information about the system.
 
