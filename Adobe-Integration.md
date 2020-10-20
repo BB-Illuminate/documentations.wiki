@@ -1,6 +1,6 @@
 ## Adobe Integration
 
-Adobe integration is configured by using the following data:=
+illuminate's integration with Adobe is configured by using the following data:=
 
 - API Key
 - Client Secret
@@ -8,11 +8,27 @@ Adobe integration is configured by using the following data:=
 - Target Profile
 - Global Company ID
 
-<small>For more information on how to fill these fields, please refer to the illuminate integrations section.</small>
+These are the instructions provided to users setting up the integration:=
+
+illuminate integrates with Adobe accounts that have A4T!
+
+Pull test data into illuminate from Adobe, quickly tying data to rich case study content. This paints the full picture of a test - from hypothesis and screenshots to the final report and customer insights. Here are the instructions:
+
+Login to Adobe IO Console - https://www.adobe.io/
+Create a new API Key for Adobe Analytics using the illuminate-provided public key. Make sure you set up using the "Service Account Integration" type.
+After creating, click "Services and add "Adobe Target" and select the appropriate product profile. It is often "Default Workspace."
+Once this is completed, please enter the following information:
+API Key
+Client Secret
+JWT Payload (found on the JWT tab for the integration)
+Target Profile
+Global Company ID
+
+<small>To view this information live or access your downloadable key, please refer to the illuminate Integrations section within the Settings menu.</small>
 
 ---
 
-After the configuration, you will be able to create experiments importing then from Adobe target.
+After the configuration, users are able to create experiments by importing them from Adobe target.
 
 
 For that purpose, illuminate uses the following data from the API:
@@ -36,17 +52,17 @@ Related to experiences we use the following field on each experience
 <br />
 <br />
 
-Now talking about reports, illuminate will save on our database all content present on the field "metrics" for the experiment using the following data:
+When reporting, illuminate will save on our database all content present on the field "metrics" for the experiment using the following data:
 
 - metricLocalId
 - name
 - totals[visitor][totals][entries]
 - totals[visit][totals][entries]
 
-And possible the same field with the selected counting methodology
+The user may also select the desired counting methodology.
 
 ---
 
 ## Privacy
 
-In illuminate, we respect your client's privacy, and we will not save any identifying information from your account such as users IP's, user ID, Eloqua id, or anything that would be inappropriate
+illuminate does not save any personally identifiable information (PII). illuminate does not save any user IPs or user IDs. The purpose of the Adobe integration is to pull in the aggregate metrics from a test for the user's ease of use. No user level data is collected.
